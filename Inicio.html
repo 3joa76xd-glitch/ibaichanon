@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>GymLog - Tu Diario de Entrenamiento</title>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>...</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- NAVEGACIÓN -->
+<table class="navbar">
+  <tr>
+    <td class="brand">&#127947; GymLog</td>
+    <td><a href="#inicio">Inicio</a></td>
+    <td><a href="Ejercicios.html">Ejercicios</a></td>
+    <td><a href="#progresos">Progresos</a></td>
+    <td><a href="Perfil.html">Perfil</a></td>
+    <td class="user" id="navbar-user">Ibai Shanon</td>
+  </tr>
+</table>
+
+<!-- SECCIÓN INICIO -->
+<a name="inicio"></a>
+<h2 class="section-title">Mi Diario de Entrenamiento - Junio 2026</h2>
+
+<table class="layout">
+  <tr>
+
+    <!-- COLUMNA IZQUIERDA -->
+    <td>
+
+      <!-- BUSCADOR -->
+      <table class="card">
+        <tr class="card-title"><td>Buscar y A&ntilde;adir Ejercicio</td></tr>
+        <tr class="card-body"><td>
+          <form method="GET" action="Ejercicios.html" class="search-form" id="form-buscar">
+            <input type="text" name="buscar" id="input-buscar" placeholder="Buscar Ejercicio (ej: Press de Banca)">
+            <input type="submit" value="Buscar">
+          </form>
+          <br>
+          <b>Populares:</b>
+          <div class="tag-list" id="lista-populares">
+            <a href="#sentadilla">Sentadilla con Barra: 5</a>
+            <a href="#press-banca">Press Banca: 85kg x 5</a>
+            <a href="#encbitrolar">Encbitrolar: 6</a>
+            <a href="#peso-muerto">Peso Muerto: 130kg x 6</a>
+            <a href="#prescilla">Rhs Prescilla: 130kg x 4</a>
+          </div>
+        </td></tr>
+      </table>
+
+      <!-- AÑADIR SERIE -->
+      <table class="card">
+        <tr class="card-title"><td>A&ntilde;adir Registro: Sentadilla con Barra (Hoy)</td></tr>
+        <tr class="card-body"><td>
+          <form id="form-serie">
+            <label>Ejercicio</label>
+            <input type="text" id="serie-ejercicio" value="Sentadilla con Barra">
+
+            <label>Fecha</label>
+            <input type="text" id="serie-fecha" value="15 Jun 2026">
+
+            <div class="set-row">
+              <label>Serie 1 &mdash; Peso (kg) / Reps</label>
+              <input type="number" id="serie1_peso" value="100"> kg
+              <input type="number" id="serie1_reps" value="6"> reps
+            </div>
+
+            <div class="set-row">
+              <label>Serie 2 &mdash; Peso (kg) / Reps</label>
+              <input type="number" id="serie2_peso" value="105"> kg
+              <input type="number" id="serie2_reps" value="5"> reps
+            </div>
+
+            <div class="set-row">
+              <label>Serie 3 &mdash; Peso (kg) / Reps</label>
+              <input type="number" id="serie3_peso" value="110"> kg
+              <input type="number" id="serie3_reps" value="5"> reps
+            </div>
+
+            <input type="submit" value="+ A&ntilde;adir Serie">
+          </form>
+        </td></tr>
+      </table>
+
+    </td>
+
+    <!-- COLUMNA CENTRAL: CALENDARIO -->
+    <td>
+      <a name="calendario"></a>
+      <table class="card calendar">
+        <tr class="cal-title"><td colspan="7">Calendario de Entrenamiento - Junio 2026</td></tr>
+        <tr class="cal-head">
+          <td>Lun</td><td>Mar</td><td>Mi&eacute;</td><td>Jue</td><td>Vie</td><td>S&aacute;b</td><td>Dom</td>
+        </tr>
+        <tr>
+          <td class="cal-day empty"></td>
+          <td class="cal-day">1<br><a href="#inicio">&#127947;</a></td>
+          <td class="cal-day">2<br><a href="#inicio">&#127947;</a></td>
+          <td class="cal-day">3<br><a href="#inicio">&#127947;</a></td>
+          <td class="cal-day">4<br><a href="#inicio">&#127947;</a></td>
+          <td class="cal-day">5<br><a href="#inicio">&#127947;</a></td>
+          <td class="cal-day">6</td>
+        </tr>
+        <tr>
+          <td class="cal-day">7</td>
+          <td class="cal-day">8<br><a href="#inicio">&#127947;</a></td>
+          <td class="cal-day">9</td>
+          <td class="cal-day">10<br><a href="#inicio">&#127947;</a></td>
+          <td class="cal-day">11</td>
+          <td class="cal-day">12</td>
+          <td class="cal-day">13</td>
+        </tr>
+        <tr>
+          <td class="cal-day">14<br><a href="#inicio">&#127947;</a></td>
+          <td class="cal-day">13<br><a href="#inicio">&#127947;</a></td>
+          <td class="cal-day">14</td>
+          <td class="cal-day today">
+            <b>15 Hoy</b>
+            <small>
+              Sentadilla: 110kg x 5<br>
+              Press Banca: 85kg x 6<br>
+              Peso Muerto: 130kg x 4
+            </small>
+          </td>
+          <td class="cal-day">16<br><a href="#inicio">&#127947;</a></td>
+          <td class="cal-day">17</td>
+          <td class="cal-day">18</td>
+        </tr>
+        <tr>
+          <td class="cal-day">19</td><td class="cal-day">20</td><td class="cal-day">21</td>
+          <td class="cal-day">22</td><td class="cal-day">23</td><td class="cal-day">24</td><td class="cal-day">25</td>
+        </tr>
+        <tr>
+          <td class="cal-day">26</td><td class="cal-day">27</td><td class="cal-day">28</td>
+          <td class="cal-day">29</td><td class="cal-day">30</td><td class="cal-day">31</td>
+          <td class="cal-day empty"></td>
+        </tr>
+      </table>
+    </td>
+
+    <!-- COLUMNA DERECHA: HISTORIAL -->
+    <td>
+      <a name="progresos"></a>
+      <table class="card">
+        <tr class="card-title"><td>Progreso Sentadilla</td></tr>
+        <tr class="card-body"><td>
+          <table class="mini-table" id="tabla-progreso">
+            <tr><th>Semana</th><th>Kg</th></tr>
+            <tr><td>1</td><td>80</td></tr>
+            <tr><td>2</td><td>90</td></tr>
+            <tr><td>3</td><td>95</td></tr>
+            <tr><td>4</td><td>100</td></tr>
+            <tr><td>5</td><td>105</td></tr>
+            <tr><td>6</td><td>110</td></tr>
+          </table>
+        </td></tr>
+      </table>
+
+      <table class="card">
+        <tr class="card-title"><td>&Uacute;ltimos Entrenamientos</td></tr>
+        <tr class="card-body"><td>
+          <div id="feed-entrenamientos">
+            <div class="feed-item">
+              <span class="feed-icon">&#127947;</span>
+              <span class="feed-meta"><b>Sentadilla con Barra</b>110 kg &middot; 5 series &middot; Hoy</span>
+            </div>
+            <div class="feed-item">
+              <span class="feed-icon">&#127947;</span>
+              <span class="feed-meta"><b>Press de Banca</b>85 kg &middot; 6 reps &middot; Hoy</span>
+            </div>
+            <div class="feed-item">
+              <span class="feed-icon">&#127947;</span>
+              <span class="feed-meta"><b>Peso Muerto</b>130 kg &middot; 4 reps &middot; Hoy</span>
+            </div>
+          </div>
+        </td></tr>
+      </table>
+    </td>
+
+  </tr>
+</table>
+
+<footer>
+  <details class="recipe-note">
+    <summary>queque</summary>
+    <img src="queque.jpg" alt="queque">
+    <p>Receta de queque tradicional. Ingredientes: dos tazas de harina de trigo comun, dos cucharaditas de polvo de hornear, una taza de azucar blanca, ciento veintidos gramos de manteca a temperatura ambiente, tres huevos enteros, media taza de leche entera, una cucharadita de esencia de vainilla y una pizca de sal. Preparacion: Primero precalenta el horno a ciento ochenta grados Celsius y enmantece un molde para torta. Despues bati la manteca con el azucar en un bol hasta lograr una crema palida. Agrega los huevos uno a uno batiendo bien despues de cada incorporacion y suma la esencia de vainilla. Incorpora la harina, el polvo de hornear y la sal tamizados alternandolos con la leche. Mezcla con movimientos suaves hasta obtener una masa homogenea sin grumos. Volca la masa en el molde, empareja la superficie y hornea durante cuarenta o cuarenta y cinco minutos hasta que este dorado. Pincha el centro con un palillo y si sale limpio ya est&aacute; listo. Deja enfriar diez minutos antes de desmoldar.</p>
+  </details>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
